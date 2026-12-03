@@ -1,128 +1,85 @@
-@media (min-width: 280px) and (max-width: 480px) {
-  #logo {
-    font-size: 0.5rem;
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1d1611;
+    --ink: #f5eecd;
+    --muted: #d3c6a6;
+    --btn: #c5c598;
+    --onbtn: #1d1611;
+    --glass: rgba(101, 77, 62, 0.4);
+    --glass2: rgba(125, 96, 76, 0.55);
+    --tile: rgba(245, 238, 205, 0.07);
+    --brd: rgba(245, 238, 205, 0.2);
+    --shadow: 0 12px 44px rgba(0, 0, 0, 0.45);
+    --o1: #654d3e;
+    --o2: #8d9059;
+    --o3: #b8692a;
+    color-scheme: dark;
   }
-  .nav-bar p {
-    font-size: 0.5rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
   }
+}
 
-  .nav-bar {
-    height: 1.2rem;
-    padding: 1.2rem;
-    background-image: linear-gradient(
-      145deg,
-      black,
-      #242323,
-      black,
-      #242323,
-      black
-    );
-    color: #ede6e6;
-    border-top: none;
-    border-bottom: 4px solid rgb(208, 208, 208);
-    align-items: center;
-    display: flex;
-    justify-content: space-between;
-    border-bottom-left-radius: 4rem;
-    border-bottom-right-radius: 4rem;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    backdrop-filter: blur(2px);
+@media (min-width: 1440px) {
+  .wrap {
+    width: min(100% - 3rem, 82rem);
   }
+}
 
-  .container {
-    background-size: cover;
-    min-height: 100vh;
-    align-items: center;
-    justify-content: center;
-    display: flexbox;
-    padding: 1rem;
-    background-repeat: no-repeat;
-    backdrop-filter: blur(15px);
-    margin: 0rem;
-    margin-top: 1rem;
-    border: 4px solid rgb(255, 0, 0);
-    background-image: linear-gradient(45deg, #101010, #c00000, #1a1a1a);
+@media (prefers-reduced-motion: no-preference) {
+  .frame {
+    animation: bob 8s ease-in-out infinite;
   }
-
-  .about1 {
-    color: white;
-    padding: 10px;
-    text-align: center;
-    align-items: center;
-    font-size: 0.8rem;
+  .hero .copy {
+    animation: in 1s both;
   }
-
-  .first img {
-    width: 280px;
-    height: 250px;
-    border-radius: 15px;
-    border: 2px solid #ef7e56;
-    /* box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.344); */
+  .hero .art {
+    animation: in 1s 0.2s both;
   }
+}
 
-  .second img {
-    width: 260px;
-    height: 280px;
-    border-radius: 15px;
-    border: 2px solid #ef7e56;
-    /* box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.344); */
+@media (hover: hover) {
+  .verse {
+    transition:
+      background 0.3s,
+      transform 0.3s;
   }
-
-  .about2 {
-    color: white;
-    padding: 10px;
-    text-align: center;
-    align-items: center;
-    font-size: 0.8rem;
+  .verse:hover {
+    background: var(--glass2);
+    transform: translateY(-3px);
   }
+}
 
-  .text-area1 {
-    width: 15rem;
-    max-height: 300px;
-    background-color: transparent;
-    color: white;
-    padding: 20px;
-    border: 3px solid white;
-    overflow-y: auto;
-    overflow-x: hidden;
-    text-align: center;
-
-    font-size: 0.8rem;
-
-    background-image: linear-gradient(40deg, #131313, black, #141414);
-    /* box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.344); */
+@media (min-width: 860px) {
+  .hero {
+    grid-template-columns: 1.15fr 0.85fr;
+    min-height: min(44rem, 80svh);
   }
-
-  .text-area2 {
-    width: 12rem;
-    max-height: 250px;
-    background-color: transparent;
-    color: white;
-    padding: 50px;
-    border: 3px solid white;
-    overflow-y: auto;
-    overflow-x: hidden;
-    text-align: center;
-
-    font-size: 0.8rem;
-
-    background-image: linear-gradient(40deg, #131313, black, #141414);
-    /* box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.344); */
+  .bond {
+    grid-template-columns: 5fr 6fr;
+    align-items: stretch;
   }
+  .photo img {
+    height: 100%;
+    aspect-ratio: auto;
+  }
+}
 
-  .first {
-    min-width: fit-content;
-    background-image: linear-gradient(40deg, #131313, black, #141414);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 2rem;
-    padding: 1rem;
-    border-radius: 20px;
-  
-    box-shadow: inset 0px 4px 10px #ff0000;
+@media (max-width: 420px) {
+  body {
+    font-size: 1.1rem;
+  }
+  .logo {
+    font-size: 1.3rem;
+  }
+  .links a {
+    padding: 0 0.6rem;
+    font-size: 1.05rem;
+  }
+  .nav {
+    padding-left: 0.7rem;
   }
 }

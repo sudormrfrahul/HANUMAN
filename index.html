@@ -2,554 +2,308 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Hanuman – the complete Hanuman Chalisa in Devanagari, in a calm, readable glass interface."
+    />
+    <title>Hanuman</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap"
+    />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="media.css" />
-    <!-- <link rel="stylesheet" href="mobile.css"> -->
-    <link rel="icon" href="mace.png" type="webp" />
-    <title>Hanuman</title>
+    <link rel="icon" type="image/png" href="mace.png" />
   </head>
   <body>
-    <nav class="nav-bar">
-      <h2 id="logo">॥ Jai shree Ram ॥</h2>
-      <p>No fear -<br />hanuman ji is Here</p>
-      <img src="mace.png" alt="png" id="gada" />
-      <p>Forget everything and<br />connect with me.</p>
+    <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+    <nav class="nav glass" aria-label="Main">
+      <a class="logo" href="#home"
+        ><span class="mace" aria-hidden="true"></span>Hanuman</a
+      >
+      <div class="links">
+        <a href="#bhakti">Bhakti</a><a href="#chalisa">Chalisa</a>
+      </div>
+      <button id="theme" type="button" aria-label="Switch theme">☾</button>
     </nav>
-    <div class="container">
-      <div class="first">
-        <div class="about1">
-          <h2>1. Hanuman Chalisa</h2>
-          <br />
-          <p>
-            No doubt this is the best and specially my favourite.<br />One of
-            the most powerfull music/lyrics.<br />Give goosebumps if feel from
-            inside.
+
+    <header id="home" class="hero wrap">
+      <div class="copy">
+        <h1>
+          <span class="en">Hanuman</span
+          ><span class="hi" lang="hi">हनुमान</span>
+        </h1>
+        <p class="lead" lang="hi">
+          बल बुद्धि विद्या देहु मोहिं,<br />हरहु कलेश विकार॥
+        </p>
+        <p class="tr">
+          Grant me strength, wisdom and knowledge, and carry away my sorrows and
+          flaws.
+        </p>
+        <div class="cta">
+          <a class="btn" href="#chalisa">Read the Chalisa</a
+          ><a class="btn ghost glass" href="#bhakti">Ram and Hanuman</a>
+        </div>
+        <ul class="pills">
+          <li class="glass" lang="hi">४० चौपाई</li>
+          <li class="glass" lang="hi">३ दोहा</li>
+        </ul>
+      </div>
+      <figure class="art">
+        <div class="frame glass">
+          <div class="niche">
+            <img
+              src="hanuman-meditation.webp"
+              alt="Hanuman seated in meditation on a rock, his golden mace over his shoulder"
+              width="736"
+              height="720"
+            />
+          </div>
+        </div>
+        <figcaption class="chip glass" lang="hi">जय हनुमान</figcaption>
+      </figure>
+    </header>
+
+    <section id="bhakti" class="wrap">
+      <div class="head">
+        <h2>Bhakti</h2>
+        <div class="orn">
+          <i></i><span class="mace" aria-hidden="true"></span><i></i>
+        </div>
+      </div>
+      <div class="bond">
+        <figure class="photo glass">
+          <img
+            src="ram-hanuman.webp"
+            alt="Ram and Hanuman in a close embrace"
+            loading="lazy"
+          />
+        </figure>
+        <div class="quote glass">
+          <h3>All of his strength comes from serving Ram.</h3>
+          <p class="v" lang="hi">
+            राम रसायन तुम्हरे पासा।<br />सदा रहो रघुपति के दासा॥
+          </p>
+          <p class="tr">
+            You hold the elixir of Ram’s name, and you remain forever the
+            servant of the Lord of the Raghus.
           </p>
         </div>
-        <img src="hanuman7.jpg" alt="hanuman" />
-        <div class="text-area1">
-          <h3 id="hanuman-chalisa">Hanuman Chalisa</h3>
-          <br />
+      </div>
+    </section>
+
+    <section id="chalisa" class="wrap">
+      <div class="head">
+        <h2>Hanuman Chalisa</h2>
+        <p class="sub" lang="hi">श्री हनुमान चालीसा</p>
+        <div class="orn">
+          <i></i><span class="mace" aria-hidden="true"></span><i></i>
+        </div>
+        <div class="tools glass" role="group" aria-label="Text size">
+          <button type="button" data-s="-1" aria-label="Smaller text">A−</button
+          ><button type="button" data-s="1" aria-label="Larger text">A+</button>
+        </div>
+      </div>
+      <div class="verses glass" lang="hi">
+        <article class="verse doha">
+          <span class="n">दोहा</span>
           <p>
             श्री गुरु चरण सरोज रज, निज मनु मुकुरु सुधारि,<br />बरनऊँ रघुवर बिमल
             जसु, जो दायकु फल चारि॥
           </p>
-          <br />
-          <hr />
-          <br />
+        </article>
+        <article class="verse doha">
+          <span class="n">दोहा</span>
           <p>
-            बुद्धिहीन तनु जानिके, सुमिरो पवन कुमार।<br />
-            बल बुद्धि विद्या देहु मोहिं, हरहु कलेश विकार॥
+            बुद्धिहीन तनु जानिके, सुमिरो पवन कुमार।<br />बल बुद्धि विद्या देहु
+            मोहिं, हरहु कलेश विकार॥
           </p>
-          <br />
-          <hr />
-          <br />
+        </article>
+        <article class="verse">
+          <span class="n">१</span>
+          <p>जय हनुमान ज्ञान गुन सागर।<br />जय कपीस तिहुं लोक उजागर॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२</span>
+          <p>रामदूत अतुलित बल धामा।<br />अंजनि पुत्र पवनसुत नामा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३</span>
+          <p>महाबीर बिक्रम बजरंगी।<br />कुमति निवार सुमति के संगी॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">४</span>
+          <p>कंचन बरन बिराज सुबेसा।<br />कानन कुंडल कुंचित केसा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">५</span>
+          <p>हाथ बज्र औ ध्वजा बिराजै।<br />काँधे मूँज जनेऊ साजै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">६</span>
+          <p>शंकर सुवन केसरी नंदन।<br />तेज प्रताप महा जग वंदन॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">७</span>
+          <p>विद्यावान गुनी अति चातुर।<br />राम काज करिबे को आतुर॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">८</span>
+          <p>प्रभु चरित्र सुनिबे को रसिया।<br />राम लखन सीता मन बसिया॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">९</span>
+          <p>सूक्ष्म रूप धरि सियहिं दिखावा।<br />बिकट रूप धरि लंक जरावा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१०</span>
+          <p>भीम रूप धरि असुर संहारे।<br />रामचन्द्र के काज संवारे॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">११</span>
+          <p>लाय संजीवन लखन जियाये।<br />श्रीरघुबीर हरषि उर लाये॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१२</span>
+          <p>रघुपति कीन्ही बहुत बड़ाई।<br />तुम मम प्रिय भरतहि सम भाई॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१३</span>
+          <p>सहस बदन तुम्हरो जस गावैं।<br />अस कहि श्रीपति कंठ लगावैं॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१४</span>
+          <p>सनकादिक ब्रह्मादि मुनीसा।<br />नारद सारद सहित अहीसा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१५</span>
+          <p>जम कुबेर दिगपाल जहाँ ते।<br />कवि कोविद कहि सके कहाँ ते॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१६</span>
+          <p>तुम उपकार सुग्रीवहि कीन्हा।<br />राम मिलाय राजपद दीन्हा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१७</span>
+          <p>तुम्हरो मंत्र बिभीषन माना।<br />लंकेश्वर भए सब जग जाना॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१८</span>
+          <p>जुग सहस्त्र जोजन पर भानू।<br />लील्यो ताहि मधुर फल जानू॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१९</span>
+          <p>प्रभु मुद्रिका मेलि मुख माहीं।<br />जलधि लांघि गये अचरज नाहीं॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२०</span>
+          <p>दुर्गम काज जगत के जेते।<br />सुगम अनुग्रह तुम्हरे तेते॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२१</span>
+          <p>राम दुआरे तुम रखवारे।<br />होत न आज्ञा बिनु पैसारे॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२२</span>
+          <p>सब सुख लहै तुम्हारी सरना।<br />तुम रक्षक काहू को डर ना॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२३</span>
+          <p>आपन तेज सम्हारो आपै।<br />तीनों लोक हाँक ते काँपै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२४</span>
+          <p>भूत पिशाच निकट नहिं आवै।<br />महाबीर जब नाम सुनावै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२५</span>
+          <p>नासै रोग हरै सब पीरा।<br />जपत निरंतर हनुमत बीरा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२६</span>
+          <p>संकट तें हनुमान छुड़ावै।<br />मन क्रम बचन ध्यान जो लावै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२७</span>
+          <p>सब पर राम तपस्वी राजा।<br />तिनके काज सकल तुम साजा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२८</span>
+          <p>और मनोरथ जो कोई लावै।<br />सोइ अमित जीवन फल पावै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२९</span>
+          <p>चारों जुग परताप तुम्हारा।<br />है परसिद्ध जगत उजियारा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३०</span>
+          <p>साधु संत के तुम रखवारे।<br />असुर निकंदन राम दुलारे॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३१</span>
+          <p>अष्ट सिद्धि नौ निधि के दाता।<br />अस बर दीन जानकी माता॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३२</span>
+          <p>राम रसायन तुम्हरे पासा।<br />सदा रहो रघुपति के दासा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३३</span>
+          <p>तुम्हरे भजन राम को पावै।<br />जनम जनम के दुख बिसरावै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३४</span>
+          <p>अन्त काल रघुबर पुर जाई।<br />जहाँ जन्म हरि-भक्त कहाई॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३५</span>
+          <p>और देवता चित्त न धरई।<br />हनुमत सेइ सर्ब सुख करई॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३६</span>
+          <p>संकट कटै मिटै सब पीरा।<br />जो सुमिरै हनुमत बलबीरा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३७</span>
+          <p>जय जय जय हनुमान गोसाईं।<br />कृपा करहु गुरुदेव की नाईं॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३८</span>
+          <p>जो सत बार पाठ कर कोई।<br />छूटहि बंदि महा सुख होई॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३९</span>
+          <p>जो यह पढ़ै हनुमान चालीसा।<br />होय सिद्धि साखी गौरीसा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">४०</span>
+          <p>तुलसीदास सदा हरि चेरा।<br />कीजै नाथ हृदय महँ डेरा॥</p>
+        </article>
+        <article class="verse doha">
+          <span class="n">दोहा</span>
           <p>
-            जय हनुमान ज्ञान गुन सागर।<br />
-            जय कपीस तिहुं लोक उजागर॥
+            पवनतनय संकट हरन, मंगल मूरति रूप।<br />राम लखन सीता सहित, हृदय बसहु
+            सुर भूप॥
           </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            रामदूत अतुलित बल धामा।<br />
-            अंजनि पुत्र पवनसुत नामा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            महाबीर बिक्रम बजरंगी।<br />
-            कुमति निवार सुमति के संगी॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            कंचन बरन बिराज सुबेसा।<br />
-            कानन कुंडल कुंचित केसा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            हाथ बज्र औ ध्वजा बिराजै।<br />
-            काँधे मूँज जनेऊ साजै॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            शंकर सुवन केसरी नंदन।<br />
-            तेज प्रताप महा जग वंदन॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            विद्यावान गुनी अति चातुर।<br />
-            राम काज करिबे को आतुर॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            प्रभु चरित्र सुनिबे को रसिया।<br />
-            राम लखन सीता मन बसिया॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            सूक्ष्म रूप धरि सियहिं दिखावा।<br />
-            बिकट रूप धरि लंक जरावा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            भीम रूप धरि असुर संहारे।<br />
-            रामचन्द्र के काज संवारे॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            लाय संजीवन लखन जियाये।<br />
-            श्रीरघुबीर हरषि उर लाये॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            रघुपति कीन्ही बहुत बड़ाई।<br />
-            तुम मम प्रिय भरतहि सम भाई॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            सहस बदन तुम्हरो जस गावैं।<br />
-            अस कहि श्रीपति कंठ लगावैं॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            सनकादिक ब्रह्मादि मुनीसा।<br />
-            नारद सारद सहित अहीसा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            जम कुबेर दिगपाल जहाँ ते।<br />
-            कवि कोविद कहि सके कहाँ ते॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            तुम उपकार सुग्रीवहि कीन्हा।<br />
-            राम मिलाय राजपद दीन्हा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            तुम्हरो मंत्र बिभीषन माना।<br />
-            लंकेश्वर भए सब जग जाना॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            जुग सहस्त्र जोजन पर भानू।<br />
-            लील्यो ताहि मधुर फल जानू॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            प्रभु मुद्रिका मेलि मुख माहीं।<br />
-            जलधि लांघि गये अचरज नाहीं॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            दुर्गम काज जगत के जेते।<br />
-            सुगम अनुग्रह तुम्हरे तेते॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            राम दुआरे तुम रखवारे।<br />
-            होत न आज्ञा बिनु पैसारे॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            सब सुख लहै तुम्हारी सरना।<br />
-            तुम रक्षक काहू को डर ना॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            आपन तेज सम्हारो आपै।<br />
-            तीनों लोक हाँक ते काँपै॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            भूत पिशाच निकट नहिं आवै।<br />
-            महाबीर जब नाम सुनावै॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            नासै रोग हरै सब पीरा।<br />
-            जपत निरंतर हनुमत बीरा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            संकट तें हनुमान छुड़ावै।<br />
-            मन क्रम बचन ध्यान जो लावै॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            सब पर राम तपस्वी राजा।<br />
-            तिनके काज सकल तुम साजा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            और मनोरथ जो कोई लावै।<br />
-            सोइ अमित जीवन फल पावै॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            चारों जुग परताप तुम्हारा।<br />
-            है परसिद्ध जगत उजियारा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            साधु संत के तुम रखवारे।<br />
-            असुर निकंदन राम दुलारे॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            अष्ट सिद्धि नौ निधि के दाता।<br />
-            अस बर दीन जानकी माता॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            राम रसायन तुम्हरे पासा।<br />
-            सदा रहो रघुपति के दासा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            तुम्हरे भजन राम को पावै।<br />
-            जनम जनम के दुख बिसरावै॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            अन्त काल रघुबर पुर जाई।<br />
-            जहाँ जन्म हरि-भक्त कहाई॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            और देवता चित्त न धरई।<br />
-            हनुमत सेइ सर्ब सुख करई॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            संकट कटै मिटै सब पीरा।<br />
-            जो सुमिरै हनुमत बलबीरा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            जय जय जय हनुमान गोसाईं।<br />
-            कृपा करहु गुरुदेव की नाईं॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            जो सत बार पाठ कर कोई।<br />
-            छूटहि बंदि महा सुख होई॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            जो यह पढ़ै हनुमान चालीसा।<br />
-            होय सिद्धि साखी गौरीसा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            तुलसीदास सदा हरि चेरा।<br />
-            कीजै नाथ हृदय महँ डेरा॥
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            पवनतनय संकट हरन, मंगल मूरति रूप।<br />
-            राम लखन सीता सहित, हृदय बसहु सुर भूप॥
-          </p>
-        </div>
+        </article>
       </div>
-      <br />
-      <br />
+    </section>
 
-      <div class="second">
-        <div class="about2">
-          <h2>2. Bajrang Baan</h2>
-          <p>
-            Banrang Baan is very peaceful,<br />Such a nice song.<br />The one
-            who really believe in hanuman ji<br />
-            can feel this.<br />Each line touches the inner soul.
-          </p>
-        </div>
+    <footer class="foot glass wrap">
+      <span class="mace" aria-hidden="true"></span>
+      <h3>Jai Hanuman</h3>
+      <p>Jai Shree Ram</p>
+    </footer>
+    <a class="top glass" href="#home" aria-label="Back to top"
+      ><span class="mace" aria-hidden="true"></span
+    ></a>
 
-        <img src="hanuman5.jpg" alt="hanuman" />
-        <div class="text-area2">
-          <h3 id="bajrang-baan">Bajrang Baan</h3>
-          <br />
-          <p>
-            निश्चय प्रेम प्रतीत ते, विनय करें सनमान ।<br />
-            तेहि के कारज सकल शुभ, सिद्घ करैं हनुमान ।।
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            जय हनुमन्त सन्त हितकारी ।<br />
-            सुन लीजै प्रभु अरज हमारी ।।
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            जन के काज विलम्ब न कीजै ।<br />
-            आतुर दौरि महा सुख दीजै ।।
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            जैसे कूदि सुन्धु वहि पारा ।<br />
-            सुरसा बद पैठि विस्तारा ।।
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            आगे जाई लंकिनी रोका ।<br />
-            मारेहु लात गई सुर लोका ।।
-          </p>
-          <br />
-          <hr />
-          <br />
-          <p>जाय विभीषण को सुख दीन्हा ।<br />सीता निरखि परम पद लीन्हा ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>जाय विभीषण को सुख दीन्हा ।<br />सीता निरखि परम पद लीन्हा ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>बाग उजारी सिन्धु महं बोरा ।<br />अति आतुर जमकातर तोरा ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>अक्षय कुमार मारि संहारा ।<br />लूम लपेट लंक को जारा ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>लाह समान लंक जरि गई ।<br />जय जय धुनि सुरपुर मे भई ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>अब विलम्ब केहि कारण स्वामी ।<br /></p>
-          <p>कृपा करहु उन अन्तर्यामी ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>जय जय लक्ष्मण प्राण के दाता ।<br /></p>
-          <p>आतुर होय दुख हरहु निपाता ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>जै गिरिधर जै जै सुखसागर ।<br /></p>
-          <p>सुर समूह समरथ भटनागर ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>जय हनु हनु हनुमंत हठीले ।<br /></p>
-          <p>बैरिहि मारु बज्र की कीले ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>गदा बज्र लै बैरिहिं मारो ।<br /></p>
-          <p>महाराज प्रभु दास उबारो ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>ऊँ कार हुंकार महाप्रभु धावो ।<br /></p>
-          <p>बज्र गदा हनु विलम्ब न लावो ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>ऊँ हीं हीं हनुमन्त कपीसा ।<br /></p>
-          <p>ऊँ हुं हुं हनु अरि उर शीशा ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>सत्य होहु हरि शपथ पाय के ।<br /></p>
-          <p>रामदूत धरु मारु जाय के ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>जय जय जय हनुमन्त अगाधा ।<br /></p>
-          <p>दुःख पावत जन केहि अपराधा ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>पूजा जप तप नेम अचारा ।<br /></p>
-          <p>नहिं जानत हौं दास तुम्हारा ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>वन उपवन, मग गिरि गृह माहीं ।<br /></p>
-          <p>तुम्हरे बल हम डरपत नाहीं ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>पांय परों कर जोरि मनावौं ।<br /></p>
-          <p>यहि अवसर अब केहि गोहरावौं ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>जय अंजनि कुमार बलवन्ता ।<br /></p>
-          <p>शंकर सुवन वीर हनुमन्ता ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>बदन कराल काल कुल घालक ।<br /></p>
-          <p>राम सहाय सदा प्रति पालक ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>भूत प्रेत पिशाच निशाचर ।<br /></p>
-          <p>अग्नि बेताल काल मारी मर ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>इन्हें मारु तोहिं शपथ राम की ।<br /></p>
-          <p>राखु नाथ मरजाद नाम की ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>जनकसुता हरि दास कहावौ ।<br /></p>
-          <p>ताकी शपथ विलम्ब न लावो ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>जय जय जय धुनि होत अकाशा ।<br /></p>
-          <p>सुमिरत होत दुसह दुःख नाशा ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>चरण शरण कर जोरि मनावौ ।<br /></p>
-          <p>यहि अवसर अब केहि गौहरावौं ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>उठु उठु उठु चलु राम दुहाई । <br /></p>
-          <p>पांय परों कर जोरि मनाई ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>ऊं चं चं चं चपल चलंता ।<br /></p>
-          <p>ऊँ हनु हनु हनु हनु हनुमन्ता ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>ऊँ हं हं हांक देत कपि चंचल ।<br /></p>
-          <p>ऊँ सं सं सहमि पराने खल दल ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>अपने जन को तुरत उबारो ।<br /></p>
-          <p>सुमिरत होय आनन्द हमारो ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>यह बजरंग बाण जेहि मारै ।<br /></p>
-          <p>ताहि कहो फिर कौन उबारै ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>पाठ करै बजरंग बाण की ।<br /></p>
-          <p>हनुमत रक्षा करैं प्राम की ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>यह बजरंग बाण जो जापै ।<br /></p>
-          <p>ताते भूत प्रेत सब कांपै ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>धूप देय अरु जपै हमेशा ।<br /></p>
-          <p>ताके तन नहिं रहै कलेशा ।।</p>
-          <br />
-          <hr />
-          <br />
-          <p>
-            प्रेम प्रतीतहि कपि भजै, सदा धरैं उर ध्यान ।<br />
-            तेहि के कारज सकल शुभ, सिद्घ करैं हनुमान ।।
-          </p>
-        </div>
-      </div>
-      <br />
-      <br />
-      <div class="foot">
-        <h3 id="f-text">Jai Hanuman</h3>
-        <p id="shree-ram">Jai Shree Ram</p>
-      </div>
-    </div>
+    <script src="app.js" defer></script>
   </body>
 </html>
